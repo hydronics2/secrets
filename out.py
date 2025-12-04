@@ -1,3 +1,7 @@
+# most online interpreters don't have cryptography
+# try https://jupyter.org/try-jupyter/lab/
+
+
 import base64
 from cryptography.fernet import Fernet
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
